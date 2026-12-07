@@ -1,0 +1,4 @@
+Name: YOUR FULL NAME
+Student ID: YOUR STUDENT ID
+GitHub account URL: https://github.com/YOUR-GITHUB-USERNAME
+PyPI library URL: https://pypi.org/project/textstats-demo/

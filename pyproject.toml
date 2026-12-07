@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# NOTE: the name must be unique on PyPI. Change it if "textstats-demo" is taken
+# (for example "textstats-demo-yourname") and rename it everywhere it appears.
+name = "textstats-demo"
+version = "0.1.0"
+description = "Small, dependency-free helpers for analysing text."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "YOUR NAME", email = "you@example.com" }]
+keywords = ["text", "statistics", "word count", "education"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/YOUR-GITHUB-USERNAME/textstats-demo"
+
+[tool.setuptools.packages.find]
+where = ["src"]
